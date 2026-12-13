@@ -335,10 +335,12 @@ h1 {
         flex: none;
     }
 
-    .timeline-card h2 {
-        font-size: 14px;
+    .timeline-card h2,
+    .timeline-card h3 {
+        font-size: 16px;
         line-height: 1.25;
-        word-break: break-word;
+        word-break: normal;
+        overflow-wrap: break-word;
     }
 
     .timeline-card p {
@@ -364,23 +366,31 @@ h1 {
         font-size: 30px;
     }
 
-    .modal-content .row:first-of-type {
-        flex-direction: row;
-        align-items: center;
+    .modal-content .row {
+        max-width: 100%;
+        flex-wrap: wrap;
         gap: 12px;
+        box-sizing: border-box;
     }
 
-    .modal-content .row:first-of-type img {
-        width: 80px;
-        height: 80px;
-        flex: none;
+    #modalImg {
+        width: 72px;
+        max-width: 72px;
+        height: 72px;
+        max-height: 72px;
+        flex: 0 0 72px;
+        object-fit: contain;
         margin: 0;
     }
 
-    .modal-content h2 {
+    #modalTitle {
+        flex: 1 1 160px;
+        min-width: 0;
         font-size: 18px;
         line-height: 1.25;
         margin: 0;
+        word-break: normal;
+        overflow-wrap: break-word;
     }
 
     .modal-date {
@@ -388,17 +398,14 @@ h1 {
         margin: 10px 0;
     }
 
-    .modal-content .row:not(:first-of-type) {
-        flex-direction: column;
-    }
-
-    .modal-content img {
+    #modalImg2,
+    #modalImg3 {
         width: 100%;
         max-width: 100%;
         height: auto;
         max-height: none;
+        flex: 0 0 100%;
         object-fit: contain;
     }
-}
 }
 
